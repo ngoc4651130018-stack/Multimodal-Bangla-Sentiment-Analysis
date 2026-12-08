@@ -13,4 +13,5 @@
 
 ## Dữ liệu thực nghiệm đầy đủ
 Toàn bộ bộ dữ liệu gốc gồm **3.992 mẫu âm thanh (`Voice_folder`) và văn bản (`Text_folder.xlsx`)** được lưu trữ công khai tại Google Drive:
-- **Link tải dữ liệu đầy đủ:** [Truy cập Google Drive tại đây](https://drive.google.com/drive/folders/1zAdbBuLBn5qxZzgdsokuJcKovEZI6NA0?usp=sharing)
+- **Link tải dữ liệu đầy đủ:** [Truy cập Google Drive tại đây](https://drive.google.com/drive/folders/1zAdbBuLBn5qxZzgdsokuJcKovEZl6NA0?usp=drive_link))
+
